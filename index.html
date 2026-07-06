@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sawit Nusantara - Inovasi Hijau Berkelanjutan</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Kembali ke Atas"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fas fa-seedling"></i> Sawit<span>Nusantara</span></a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Tentang Kami</a>
+                <a href="#products" class="nav-link">Produk</a>
+                <a href="#process" class="nav-link">Proses</a>
+                <a href="#stats" class="nav-link">Statistik</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-toggle" id="mobileMenu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section id="hero" class="hero-section">
+        <div class="slider-container">
+            <!-- Slide 1 menggunakan Link ke-1 -->
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://share.google/80fjweS3m0iEV0sM8');">
+                <div class="hero-content">
+                    <h1>Pionir Kelapa Sawit Berkelanjutan</h1>
+                    <p>Mengintegrasikan teknologi modern dengan kearifan lokal demi masa depan bumi yang lebih hijau.</p>
+                    <a href="#about" class="btn btn-primary">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+            <!-- Slide 2 menggunakan Link ke-2 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://share.google/pk9nlJhwjQQMo5xbI');">
+                <div class="hero-content">
+                    <h1>Minyak Sawit Berkualitas Tinggi</h1>
+                    <p>Dari perkebunan terbaik Nusantara, diproses secara higienis untuk kebutuhan global.</p>
+                    <a href="#products" class="btn btn-primary">Lihat Produk</a>
+                </div>
+            </div>
+            <!-- Slide 3 menggunakan Link ke-3 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://share.google/WcPXTSaWmX6gwHxpv');">
+                <div class="hero-content">
+                    <h1>Realita Kehidupan Sawit</h1>
+                    <p>Dedikasi tinggi di lapangan untuk menghasilkan produk komoditas terbaik bangsa.</p>
+                    <a href="#gallery" class="btn btn-primary">Lihat Dokumentasi</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <!-- Menggunakan Link ke-4 sebagai gambar utama Profil -->
+                    <img src="https://share.google/qGt8AsSA3hxiByD6w" alt="Aktivitas Perkebunan Sawit">
+                </div>
+                <div class="about-text">
+                    <span class="sub-title">Tentang Kami</span>
+                    <h2>Menjaga Keseimbangan Ekonomi dan Ekologi</h2>
+                    <p>Sawit Nusantara hadir sebagai pemimpin industri kelapa sawit yang mengutamakan prinsip berkelanjutan (sustainability). Kami percaya bahwa hasil bumi yang melimpah harus dikelola dengan tanggung jawab penuh terhadap lingkungan dan kesejahteraan masyarakat lokal.</p>
+                    <div class="features-list">
+                        <div class="feature-item"><i class="fas fa-check-circle"></i> Sertifikasi RSPO & ISPO</div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i> Manajemen Nol Limbah (Zero Waste)</div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i> Pemberdayaan Petani Swadaya</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk Sawit Section -->
+    <section id="products" class="products-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Produk Unggulan</span>
+                <h2>Turunan Kelapa Sawit Berkualitas</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon"><i class="fas fa-tint"></i></div>
+                    <h3>Crude Palm Oil (CPO)</h3>
+                    <p>Minyak sawit mentah berkualitas tinggi yang diekstrak dari mesokarp buah kelapa sawit pilihan.</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon"><i class="fas fa-cookie-bite"></i></div>
+                    <h3>Palm Kernel Oil (PKO)</h3>
+                    <p>Minyak inti sawit murni yang kaya akan asam laurat, ideal untuk industri pangan dan oleokimia.</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Biomassa & Pupuk Organik</h3>
+                    <p>Pemanfaatan pelepah dan janjangan kosong menjadi energi terbarukan serta penyubur tanah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proses Produksi Section -->
+    <section id="process" class="process-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Alur Kerja</span>
+                <h2>Proses Produksi Kami</h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Pemanenan Tepat Waktu</h3>
+                    <p>Buah sawit dipanen hanya saat mencapai tingkat kematangan optimal untuk menjamin kadar asam lemak bebas yang rendah.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Sterilisasi Uap</h3>
+                    <p>Menggunakan teknologi uap tekanan tinggi untuk menghentikan aktivitas enzim dan mempermudah perontokan buah.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Ekstraksi & Pemurnian</h3>
+                    <p>Pemisahan minyak dari daging buah secara mekanis, diikuti proses klarifikasi berlapis untuk menghasilkan CPO murni.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistik Section -->
+    <section id="stats" class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3 class="counter" data-target="25000">0</h3>
+                <p>Hektar Lahan Terkelola</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="450">0</h3>
+                <p>Ribu Ton CPO / Tahun</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="1500">0</h3>
+                <p>Mitra Petani Lokal</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="32">0</h3>
+                <p>Negara Tujuan Ekspor</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section id="gallery" class="gallery-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Dokumentasi</span>
+                <h2>Galeri Aktivitas Nusantara</h2>
+            </div>
+            <div class="gallery-grid">
+                <!-- Sisa link diimplementasikan ke dalam grid galeri foto -->
+                <div class="gallery-item"><img src="https://share.google/hwTqK3sIcrlFz5yyb" alt="Dokumentasi Sawit 1"></div>
+                <div class="gallery-item"><img src="https://share.google/ztYfa0WxNYqBTP6Ho" alt="Dokumentasi Sawit 2"></div>
+                <div class="gallery-item"><img src="https://share.google/j2x4wQqRbRDvlOEhb" alt="Dokumentasi Sawit 3"></div>
+                <div class="gallery-item"><img src="https://share.google/ZYHsmuRPK9PM8ZB4e" alt="Dokumentasi Sawit 4"></div>
+                <div class="gallery-item"><img src="https://share.google/nLgAWRSNPnPNlB7PZ" alt="Dokumentasi Sawit 5"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Pertanyaan</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Bagaimana Sawit Nusantara menjaga kelestarian lingkungan?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kami menerapkan kebijakan tanpa pembakaran (Zero Burning Policy) untuk pembukaan lahan, menjaga area bernilai konservasi tinggi (HCV), dan mengolah limbah pabrik menjadi sumber energi biomassa.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah produk Sawit Nusantara sudah bersertifikasi internasional?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya, seluruh rantai pasok dan area perkebunan kami telah mengantongi sertifikat ISPO (Indonesian Sustainable Palm Oil) dan RSPO (Roundtable on Sustainable Palm Oil).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Hubungi Kami</span>
+                <h2>Mari Jalin Kerja Sama</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Kantor Pusat</h3>
+                            <p>Jl. Jenderal Sudirman No. 45, Jakarta Pusat, Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@sawitnusantara.co.id</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Nama Lengkap" required>
+                        <span class="error-msg">Nama wajib diisi</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Alamat Email" required>
+                        <span class="error-msg">Format email tidak valid</span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                        <span class="error-msg">Pesan tidak boleh kosong</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3>Sawit<span>Nusantara</span></h3>
+                <p>Menggerakkan roda ekonomi bangsa melalui tata kelola industri kelapa sawit yang berintegritas dan ramah lingkungan.</p>
+            </div>
+            <div class="footer-social">
+                <h3>Ikuti Kami</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sawit Nusantara. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
